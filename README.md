@@ -2,9 +2,9 @@
 
 > A verified, category-organized list of community plugins for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness), with exact GitHub Star counts.
 
-**Last verified:** 2026-09-28 | **Minimum at admission:** 30 stars | **Plugins:** 694
+**Last verified:** 2026-09-28 | **Minimum at admission:** 30 stars | **Plugins:** 779
 
-**Latest additions:** 2026-11-04. Existing entries retain their previous Star snapshots.
+**Latest additions:** 2026-11-19. Existing entries retain their previous Star snapshots.
 
 ## Contents
 
@@ -42,6 +42,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 - [DSH Purge](https://github.com/YuJunZhiXue/dsh-purge) - **2.5k stars** | `MIT`. Adds a DSH settings panel for managing prompt rules, permission policies, and tool-limit patches.
   - Install: `dsh plugin --profile web add https://github.com/YuJunZhiXue/dsh-purge/archive/refs/heads/master.zip`
 
+- [GoECS for DSH](https://github.com/oneclickvirt/ecs) - **2.5k stars** | `GPL-3.0-only`. Runs GoECS diagnostics locally or over SSH and exports benchmark reports as text, HTML, Markdown, or JSON.
+  - Install: `dsh plugin --profile web add dsh-plugin-goecs`
+
 - [API Relay Audit DSH](https://github.com/toby-bridges/api-relay-audit) - **860 stars** | `AGPL-3.0-only`. A DeepSeek Harness bundle for auditing API relays for prompt injection, model substitution, tool-call rewriting, SSE anomalies, and error leakage.
   - Install: `dsh plugin --profile web add "github:toby-bridges/api-relay-audit#v2.4.0"`
 
@@ -65,6 +68,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 
 - [Univer Office DSH](https://github.com/dream-num/dsh-univer-office) - **429 stars** | `Apache-2.0`. A DSH office bundle for creating and editing spreadsheets, documents, presentations, tables, canvases, and existing office files.
   - Install: `dsh plugin --profile web add dsh-univer-office`
+
+- [OneClickVirt for DSH](https://github.com/oneclickvirt/oneclickvirt) - **383 stars** | `GPL-3.0-only`. Adds tools for managing OneClickVirt virtualization deployments from DeepSeek Harness.
+  - Install: `dsh plugin --profile web add github:oneclickvirt/oneclickvirt`
 
 - [Filens DSH](https://github.com/IceWhaleTech/filens) - **314 stars** | `MIT`. Reads local documents, performs OCR and conversion, and previews files in the DSH sidebar.
   - Install: `dsh plugin --profile desktop add dsh-filens@0.1.1`
@@ -120,6 +126,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 - [DSH OpenCode Go](https://github.com/Duskriver/dsh-opencode-go) - **59 stars** | `MIT`. Connect OpenCode Go models to the DSH model provider interface.
   - Install: `dsh plugin --profile web add dsh-opencode-go@0.1.12`
 
+- [DSH Download Server](https://github.com/Jestions-dev/dsh-download-server) - **57 stars** | `MIT`. Maintains a persistent download queue with items associated with their DSH sessions.
+  - Install: `dsh plugin add dsh-dl-server@0.4.0`
+
 - [DSH Environment Inspector](https://github.com/webkubor/dsh-env-inspector) - **56 stars** | `MIT`. Inspect installed runtimes, command-line tools, plugins, credential presence, and occupied development ports.
   - Install: `dsh plugin --profile web add @dsh-plugins/dsh-env-inspector@0.2.8`
 
@@ -135,6 +144,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 - [DSH MinerU](https://github.com/HuanLinOTO/dsh-plugin-mineru) - **47 stars** | `AGPL-3.0`. MinerU-backed document parsing tools that convert PDF, images, DOCX, PPTX, and XLSX files into structured Markdown or JSON.
   - Install: `dsh plugin --profile web add @huanlin/dsh-plugin-mineru`
 
+- [DSH Auth Cookie Guard](https://github.com/jitianjiyan/dsh-auth-cookie-guard) - **44 stars** | `MIT`. Retires old desktop launch cookies and adjusts the local listener header limit to prevent startup lockouts.
+  - Install: `dsh plugin add dsh-auth-cookie-guard`
+
 - [DSH Benign Exit](https://github.com/sunruize93-cmyk/dsh-benign-exit) - **44 stars** | `MIT`. A DeepSeek Harness bundle that provides a controlled exit command for completed or canceled tasks.
   - Install: `dsh plugin --profile web add dsh-benign-exit`
 
@@ -143,6 +155,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 
 - [DSH Filesnap](https://github.com/extracurricular-ai/dsh-filesnap) - **43 stars** | `Apache-2.0`. A DeepSeek Harness rewind bundle that restores conversation state and changed files without requiring a Git repository.
   - Install: `dsh plugin --profile web add dsh-filesnap`
+
+- [DSH Oh My Claude](https://github.com/lcestou/dsh-oh-my-claude) - **41 stars** | `MIT`. Runs the local Claude Code CLI as a DSH model provider with session resume and approvals.
+  - Install: `dsh plugin --profile web add dsh-oh-my-claude`
 
 - [DSH CLI Provider](https://github.com/ClapEcho233/dsh-cli-provider) - **39 stars** | `MIT`. Use locally authenticated Codex CLI and Claude Code accounts as DSH model providers.
   - Install: `npm install && npm run build && dsh plugin --profile web add .`
@@ -171,6 +186,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 - [DSH Token Compression](https://github.com/vibe-any/dsh-plugin-save-token) - **34 stars** | `MIT`. Compress structured context and tool results with configurable encoding and summarization policies.
   - Install: `dsh plugin --profile web add dsh-plugin-save-token@2.4.1`
 
+- [fnOS CLI Skill for DSH](https://github.com/fnnas-labs/fnos-cli-skill) - **34 stars** | `MIT`. Registers a DeepSeek Harness skill and bridge for the fnOS command-line tool.
+  - Install: `dsh plugin --profile headless add github:fnnas-labs/fnos-cli-skill`
+
 - [DSH Better DeepSeek Bridge](https://github.com/EdgeTypE/dsh-better-deepseek) - **33 stars** | `MIT`. Connect the Better-DeepSeek browser extension to DeepSeek Harness through a bridge plugin.
   - Install: `dsh plugin --profile web add -w dsh-better-deepseek`
 
@@ -186,11 +204,20 @@ Each category below contains the actual plugin entries. Entries within a categor
 - [DSH Web Tokens Bridge](https://github.com/xinyuquan985-coder/DSH-webtokens) - **32 stars** | `No license detected`. Connect browser-backed model sessions to DeepSeek Harness through a dedicated bridge bundle.
   - Install: `dsh plugin --profile web add "git+https://github.com/xinyuquan985-coder/DSH-webtokens.git#v0.2.15-deepseek"`
 
+- [DSH Workspace Explorer (TM5452)](https://github.com/tm5452/dsh-workspace-explorer) - **32 stars** | `MIT`. Adds Windows disk browsing, file operations, and persistent previews to DeepSeek Harness.
+  - Install: `dsh plugin --profile web add dsh-workspace-explorer`
+
+- [DSH Codex Sync](https://github.com/Walvez/dsh-codex-sync) - **31 stars** | `MIT`. Imports Codex skills and sessions and synchronizes MCP server configuration with DeepSeek Harness.
+  - Install: `dsh plugin --profile web add dsh-codex-sync`
+
 - [DSH Git Bash Shell](https://github.com/KannaKuron/dsh-gitbash-shell) - **31 stars** | `MIT`. Run agent shell commands through Git Bash on Windows and manage the shell settings in DSH.
   - Install: `dsh plugin --profile web add dsh-gitbash-shell@0.34.2`
 
 - [DSH LSP Actions](https://github.com/PerryLink/dsh-lsp-actions) - **31 stars** | `Apache-2.0`. Use language servers for diagnostics, formatting, completion, code actions, symbols, signatures, inlay hints, and renaming.
   - Install: `dsh plugin --profile web add dsh-lsp-actions@0.5.15`
+
+- [DSH MCP Manager (hyqhyq3)](https://github.com/hyqhyq3/dsh-mcp-manager) - **31 stars** | `MIT`. Manages OAuth and stdio MCP servers with workspace isolation and optional on-demand tool discovery.
+  - Install: `dsh plugin --profile web add github:hyqhyq3/dsh-mcp-manager`
 
 - [DSH Proxy](https://github.com/smanx/dsh-proxy) - **31 stars** | `MIT`. Exposes the DSH web interface through a separate LAN port with Basic Auth and HTTP and WebSocket forwarding.
   - Install: `dsh plugin --profile web add @smanx/dsh-proxy`
@@ -242,6 +269,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 - [DSH Free Search](https://github.com/DDDMUC/dsh-free-search) - **269 stars** | `MIT`. A multi-engine DSH search provider with free backends, automatic fallback, settings, and platform search.
   - Install: `git clone https://github.com/DDDMUC/dsh-free-search.git && dsh plugin --profile web add ./dsh-free-search`
 
+- [DSH Prelude](https://github.com/dbcaskml183-dotcom/dsh-prelude) - **255 stars** | `MIT`. Suggests prompt rewrites and lets users compare revisions with the original text.
+  - Install: `dsh plugin --profile web add dsh-prompt-coach`
+
 - [DSH Harness Remote](https://github.com/liguobao/ds-harness-remote) - **234 stars** | `MIT`. A DeepSeek Harness bundle that adds encrypted remote access for continuing sessions from desktop, Web, and Android clients.
   - Install: `dsh plugin --profile web add ds-harness-remote@0.3.29`
 
@@ -250,6 +280,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 
 - [DSH WeChat Channel](https://github.com/xcisxc29/dsh-wechat) - **153 stars** | `MIT`. Control a desktop DSH agent from WeChat through a dedicated messaging channel bundle.
   - Install: `dsh plugin --profile desktop add dsh-wechat-plugin@0.43.1`
+
+- [DSH Voice Prompt Enhancer](https://github.com/Fishsb/dsh-voice-prompt-enhancer) - **131 stars** | `Apache-2.0`. Refines prompts and adds voice input controls to the DeepSeek Harness composer.
+  - Install: `dsh plugin --profile web add dsh-voice-prompt-enhancer`
 
 - [DSH Annotation](https://github.com/omdsh-dev/dsh-annotation) - **129 stars** | `MIT`. A DSH Web selection tool that annotates assistant text and sends numbered annotation blocks with a message.
   - Install: `dsh plugin --profile web add git+https://github.com/omdsh-dev/dsh-annotation.git`
@@ -365,6 +398,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 - [DSH Web LAN Access](https://github.com/AcidGr/dsh-web-lan-access) - **35 stars** | `MIT`. A DSH Web bundle that exposes the service on a local network with dynamic LAN and VPN trust handling.
   - Install: `dsh plugin --profile web add dsh-web-lan-access`
 
+- [DSH Voice Mode](https://github.com/qishuilalala/dsh-voice-mode) - **34 stars** | `MIT`. Transcribes speech into editable drafts and reads responses aloud with captions and interruption controls.
+  - Install: `dsh plugin --profile web add dsh-voice-mode`
+
 - [DSH Voice Scribe](https://github.com/PensiveFei/dsh-voice-scribe) - **34 stars** | `MIT`. A DSH voice input plugin that transcribes spoken prompts into the composer with optional OpenAI-compatible ASR.
   - Install: `dsh plugin --profile web add dsh-voice-scribe`
 
@@ -386,6 +422,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 - [DSH Think Chinese](https://github.com/Len7183/DSH-Think-zh) - **32 stars** | `MIT`. Request Simplified Chinese reasoning through a switch in DSH general settings.
   - Install: `dsh plugin --profile web add github:Len7183/DSH-Think-zh`
 
+- [DSH Ears](https://github.com/WizisCool/dsh-ears) - **31 stars** | `MIT`. Adds microphone transcription and optional text polishing before sending a draft.
+  - Install: `dsh plugin --profile web add dsh-ears`
+
 - [DSH QQ Channel](https://github.com/xcisxc29/dsh-qq-plugin) - **31 stars** | `MIT`. Control local DSH conversations from QQ through the official QQ bot platform and a dedicated settings panel.
   - Install: `dsh plugin --profile desktop add dsh-qq-plugin@1.0.5`
 
@@ -397,6 +436,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 
 - [DSH Xiaomi and Doubao TTS](https://github.com/ppy-web/dsh-plugin-xiaomi-mimo-tts) - **31 stars** | `MIT`. Read messages through Xiaomi MiMo or Doubao voices with browser speech fallback and optional interface sounds.
   - Install: `dsh plugin --profile web add dsh-xiaomi-tts@4.2.2`
+
+- [DSH Archived Chats](https://github.com/Ultroncn/dsh-archived-chats) - **30 stars** | `MIT`. Searches and manages archived sessions with batch actions, tags, ZIP backups, and conversation lineage.
+  - Install: `dsh plugin --profile web add dsh-archived-chats@latest`
 
 - [DSH Better Input](https://github.com/DIAG5/dsh-better-input) - **30 stars** | `MIT`. Add voice input, prompt editing, and local file-to-Markdown input to the DSH composer.
   - Install: `dsh plugin --profile web add dsh-better-input`
@@ -412,6 +454,15 @@ Each category below contains the actual plugin entries. Entries within a categor
 
 - [DSH Prompt Enhance](https://github.com/rongxingda/dsh-prompt-enhance) - **30 stars** | `Apache-2.0`. Rewrites draft prompts through the configured DSH model before they are sent.
   - Install: `dsh plugin --profile web add dsh-prompt-enhance`
+
+- [DSH Prompt Setting](https://github.com/zangxx66/dsh-prompt-setting) - **30 stars** | `MIT`. Adds a settings panel for searching and editing the system prompt assembled for each turn.
+  - Install: `dsh plugin --profile web add dsh-prompt-setting`
+
+- [DSH Session Navigator](https://github.com/Anlerway/dsh-session-navigator) - **30 stars** | `MIT`. Organizes sessions across workspaces with virtual folders, tags, notes, and a trash view.
+  - Install: `dsh plugin --profile web add dsh-session-navigator`
+
+- [OSS Prompt Optimizer](https://github.com/seven282/oss-prompt-optimizer) - **30 stars** | `MIT`. Rewrites prompts into role, task, context, and format sections using the Harness model service.
+  - Install: `dsh plugin --profile web add oss-prompt-optimizer`
 
 ### Memory & Knowledge
 
@@ -490,6 +541,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 - [DSH Memory Evolve](https://github.com/csyangwen/dsh-memory-evolve) - **338 stars** | `MIT`. A Web DSH memory and workflow plugin with cross-session recall, skill management, todos, session search, and external-agent dispatch.
   - Install: `dsh plugin --profile web add github:csyangwen/dsh-memory-evolve`
 
+- [DSH Live Compact](https://github.com/Tranquillitatis-Lab/dsh-live-compact) - **306 stars** | `MIT`. Compacts the latest part of an active conversation while preserving its earlier context.
+  - Install: `dsh plugin --profile headless add dsh-live-compact@1.1.12`
+
 - [PLUR DSH](https://github.com/plur-ai/plur) - **296 stars** | `Apache-2.0`. A DeepSeek Harness memory plugin that injects PLUR engrams into prompts without an MCP tool call.
   - Install: `dsh plugin add @plur-ai/dsh`
 
@@ -504,6 +558,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 
 - [Hypatia DSH](https://github.com/MarchLiu/hypatia) - **239 stars** | `MIT`. A DSH bundle that adds Hypatia skills, memory helpers, and a configurable auto-approval answerer to a profile.
   - Install: `dsh plugin --profile web add dsh-hypatia`
+
+- [Modus for DSH](https://github.com/tencentmusic/modus) - **218 stars** | `MIT`. Adds project knowledge, business constraints, and source evidence to DeepSeek Harness.
+  - Install: `dsh plugin --profile modus add @modus-ai/modus@1.0.0`
 
 - [DSH Chat Import](https://github.com/Nwflower/dsh-chat-import) - **204 stars** | `MIT`. A conversation migration plugin that imports histories from external agent tools into resumable DSH sessions and exports them back.
   - Install: `dsh plugin --profile web add dsh-chat-import`
@@ -520,11 +577,17 @@ Each category below contains the actual plugin entries. Entries within a categor
 - [DSH Git Memory](https://github.com/seriousz158/dsh-memory) - **181 stars** | `MIT`. A Git-backed long-term memory plugin that stores durable DSH memory locally, exposes settings controls, and optionally synchronizes idle sessions.
   - Install: `dsh plugin --profile web add github:seriousz158/dsh-memory`
 
+- [DSH Sessions Insight](https://github.com/Mt-Youya/dsh-plugins) - **180 stars** | `MIT`. Installs Sessions Insight through the author's DeepSeek Harness plugin collection.
+  - Install: `dsh plugin --profile desktop add @cyrusdoyle/dsh-plugins`
+
 - [Industry Research DSH](https://github.com/PerryLink/dsh-industry-research) - **179 stars** | `Apache-2.0`. A research bundle for industry maps, company timelines, evidence cards, and auditable reports in DSH.
   - Install: `dsh plugin --profile demo add dsh-industry-research`
 
 - [DSH Notes](https://github.com/zhaoolee/notes) - **173 stars** | `MIT`. A DSH tool plugin that exports agent output into a self-hosted Notes service.
   - Install: `dsh plugin --profile web add @zhaoolee/dsh-notes`
+
+- [DSH Finance](https://github.com/DKKD13/dsh-finance) - **167 stars** | `MIT`. Adds a local finance research workspace with an evidence library, stock analysis, and paper portfolio tools.
+  - Install: `dsh plugin --profile web add deepseek-harness-finance-plugin@preview`
 
 - [DSH Bili Humanism](https://github.com/InariNGT-Ofiicial/dsh-bili-humanism) - **157 stars** | `MIT`. Read Bilibili subtitles and sampled frames, keep private viewing notes, and maintain configurable persona records.
   - Install: `dsh plugin --profile web add https://github.com/InariNGT-Ofiicial/dsh-bili-humanism/releases/download/v1.10.0/dsh-bili-humanism-1.10.0.tgz`
@@ -553,6 +616,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 - [Billion Context DSH](https://github.com/Tyan66666/billion-context-dsh) - **114 stars** | `MIT`. A DSH memory plugin for large-context retrieval, persistence, and project knowledge.
   - Install: `dsh plugin --profile web add billion-context-dsh`
 
+- [DSH Reforge](https://github.com/wang1299/dsh-reforge) - **104 stars** | `MIT`. Records and reuses evidence-backed lessons from agent work in DeepSeek Harness.
+  - Install: `dsh plugin --profile web add dsh-reforge@0.1.0-alpha.2`
+
 - [DSH Project Brain](https://github.com/yj-liuzepeng/dsh-project-brain) - **103 stars** | `MIT`. Store project architecture and cross-session context for DSH agents.
   - Install: `dsh plugin --profile web add github:yj-liuzepeng/dsh-project-brain#v0.7.0-beta.2`
 
@@ -562,6 +628,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 - [StrataGate DSH Memory](https://github.com/diqierjia/StrataGate-AgentMemory) - **97 stars** | `MIT`. A DeepSeek Harness memory bundle for capturing sessions, building evidence-linked local memory, and reviewing recalled context.
   - Install: `dsh plugin --profile web add stratagate-dsh`
 
+- [Code2KB for DSH](https://github.com/Ethereal-Space-one/code2kb-agent-toolkit) - **85 stars** | `Apache-2.0`. Builds searchable knowledge bases from evidence tied to specific source code revisions.
+  - Install: `dsh plugin --profile desktop add code2kb-dsh`
+
 - [Causal Memory DSH Plugin](https://github.com/JingxuanC/causal-memory) - **81 stars** | `Apache-2.0`. A local causal-memory bridge that exposes a native DSH bundle for structured recall and memory tools.
   - Install: `cd <causal-memory-repo> && dsh plugin --profile web add "$PWD/dsh-plugin"`
 
@@ -570,6 +639,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 
 - [OpenContext DSH](https://github.com/melandlabs/opencontext) - **76 stars** | `Apache-2.0`. A DSH plugin for durable agent memory and retrieval-augmented context through OpenContext.
   - Install: `dsh plugin --profile web add dsh-opencontext`
+
+- [DocsMint for DSH](https://github.com/HiAi-gg/docsmint) - **75 stars** | `Apache-2.0`. Adds a DocsMint sidebar and agent tools for accessing cloud or self-hosted documentation.
+  - Install: `dsh plugin --profile web add @hiai-gg/dsh-docsmint`
 
 - [DSH Evolve in Git](https://github.com/Kytolly/dsh-evolve-in-git) - **73 stars** | `MIT`. A DSH bundle for Git-backed memory, skill evolution, privacy filtering, and repository-aware workflow tools.
   - Install: `dsh plugin --profile web add github:Kytolly/dsh-evolve-in-git`
@@ -582,6 +654,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 
 - [Memory Eternal DSH](https://github.com/EternalNight996/memory-eternal) - **65 stars** | `MIT`. Save conversation knowledge to a local Markdown vault with recall tools, search, and a knowledge graph.
   - Install: `dsh plugin --profile web add memory-eternal@0.17.0`
+
+- [DSH Grok Search](https://github.com/Lain-in-coding/dsh-grok-search) - **63 stars** | `MIT`. Routes DSH web searches through configurable search providers with optional fallback.
+  - Install: `dsh plugin --profile web add dsh-grok-search@0.4.0`
 
 - [DSH Sieve](https://github.com/Sev7eEn7/dsh-sieve) - **62 stars** | `MIT`. Filter tool output, prune conversation history, and control skill disclosure with an optional Web settings panel.
   - Install: `dsh plugin --profile web add dsh-sieve@0.2.0 dsh-sieve-web@0.2.0`
@@ -610,6 +685,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 - [NylonME DSH Memory](https://github.com/nylon-memory/NylonME) - **46 stars** | `MIT`. Recall and store session context through a self-hosted NylonME memory engine.
   - Install: `dsh plugin --profile web add <path-to-NylonME>/plugins/dsh-nylonme-memory`
 
+- [Deep Read Summarize](https://github.com/PensiveFei/deep-read-summarize) - **45 stars** | `MIT`. Turns books, papers, videos, and webpages into structured Markdown notes for tools such as Obsidian and Logseq.
+  - Install: `dsh plugin --profile desktop add deep-read-summarize`
+
 - [Project Orrery DSH Adapter](https://github.com/ItIsMixian/Orrery) - **45 stars** | `MIT`. A DeepSeek Harness adapter that exposes Project Orrery's traceable Markdown documentation workflow as a packaged skill.
   - Install: `dsh plugin --profile orrery-test add <adapter-directory-or-tarball>`
 
@@ -622,6 +700,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 - [SkillRoute DSH](https://github.com/erichare/skillroute) - **41 stars** | `MIT`. A DSH bundle that connects SkillRoute's skill router and MCP tools to DeepSeek Harness agents.
   - Install: `dsh plugin --profile web add @skillroute/dsh-plugin`
 
+- [DSH Session Sync](https://github.com/PerryLink/dsh-session-sync) - **39 stars** | `Apache-2.0`. Synchronizes DeepSeek Harness sessions across devices through a Git mirror and preserves both versions of conflicting history.
+  - Install: `dsh plugin --profile web add github:PerryLink/dsh-session-sync`
+
 - [DSH-KRouter](https://github.com/398894496-arch/DSH-KRouter) - **39 stars** | `MIT`. A DeepSeek Harness bundle for an Obsidian-backed knowledge system with recall, daily distillation, and self-evolution controls.
   - Install: `dsh plugin --profile web add github:398894496-arch/runtime36`
 
@@ -631,6 +712,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 - [DSH Agent Soul](https://github.com/cyanwell/dsh-agent-soul) - **36 stars** | `MIT`. Maintain layered agent memories, a structured persona directory, and configurable internal state through native DSH tools.
   - Install: `dsh plugin --profile web add link:/absolute/path/to/dsh-agent-soul`
 
+- [Honcho for DSH](https://github.com/plastic-labs/dsh-honcho) - **35 stars** | `MIT`. Connects DeepSeek Harness to Honcho for persistent memory across sessions and restarts.
+  - Install: `dsh plugin --profile web add @honcho-ai/dsh-honcho`
+
 - [DSH Engram](https://github.com/kenz1117/dsh-engram) - **34 stars** | `MIT`. Recall cross-session memories from SQLite with keyword and local-vector search, provenance, and spaced repetition.
   - Install: `dsh plugin --profile web add @kenz1117/dsh-engram@0.11.0`
 
@@ -639,6 +723,15 @@ Each category below contains the actual plugin entries. Entries within a categor
 
 - [DSH User Mirror](https://github.com/webkubor/dsh-mirror) - **34 stars** | `MIT`. Remember user preferences and working principles across sessions with memory decay and token-budgeted retrieval.
   - Install: `dsh plugin --profile web add @dsh-plugins/dsh-user-mirror@0.8.6`
+
+- [Remem for DSH](https://github.com/majiayu000/remem) - **33 stars** | `MIT`. Connects DeepSeek Harness lifecycle events to the local Remem memory runtime.
+  - Install: `dsh plugin --profile headless add @remem-ai/dsh-remem@0.1.0`
+
+- [Sage Mem](https://github.com/gezi-wen/sage-mem) - **33 stars** | `Apache-2.0`. Stores cross-session DeepSeek Harness memory in Markdown files.
+  - Install: `dsh plugin --profile web add sage-mem`
+
+- [DSH Academic Research Skills](https://github.com/nullptr-DZF/dsh-academic-research-skills) - **32 stars** | `CC-BY-NC-4.0`. Registers skills for academic research, paper drafting, manuscript review, and research workflows.
+  - Install: `dsh plugin --profile web add github:nullptr-DZF/dsh-academic-research-skills`
 
 - [DSH Host RSI Memory](https://github.com/pk14742952-AD/dsh-host-rsi) - **32 stars** | `MIT`. Store user corrections and task outcomes as persistent lessons with retrieval and repeated-loop checks.
   - Install: `dsh plugin --profile web add github:pk14742952-AD/dsh-host-rsi`
@@ -663,6 +756,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 
 - [DSH Cross-Session Memory](https://github.com/hr98w/dsh-memory) - **30 stars** | `MIT`. Maintain long-term memory across DSH conversations with project and user context.
   - Install: `dsh plugin --profile web add @hr98w/dsh-memory@0.1.4`
+
+- [DSH Library](https://github.com/PerryLink/dsh-library) - **30 stars** | `Apache-2.0`. Indexes local documents and searches them with combined semantic and keyword retrieval.
+  - Install: `dsh plugin --profile web add dsh-library`
 
 - [DSH Obsidian](https://github.com/mingzeng21/dsh-obsidian) - **30 stars** | `MIT`. Search, read, write, move, and trash notes in a local Obsidian vault through native DSH tools.
   - Install: `dsh plugin --profile web add dsh-obsidian@0.2.6`
@@ -786,6 +882,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 - [DSH Chat Wallpaper](https://github.com/LeeRolling/dsh-chat-wallpaper) - **40 stars** | `MIT`. Customize a fullscreen opening video, chat wallpaper, and large text banner in the DSH interface.
   - Install: `dsh plugin --profile web add link:/absolute/path/to/dsh-chat-wallpaper`
 
+- [DSH Claude Desktop Theme](https://github.com/zkforge/dsh-claude-desktop-theme) - **40 stars** | `MIT`. Adds light and dark themes with model and effort controls to DSH Desktop on macOS and Windows.
+  - Install: `dsh plugin --profile desktop add dsh-claude-desktop-theme`
+
 - [DSH Kimino Theme](https://github.com/niiang/dsh-kimino-theme) - **40 stars** | `MIT`. A DeepSeek Harness Web theme inspired by Kimi no Na wa with switchable visual styles that restore cleanly when removed.
   - Install: `dsh plugin --profile web add dsh-kimino-theme`
 
@@ -825,6 +924,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 - [DSH Boot Animation Pro](https://github.com/Yiheng-guo/dsh-boot-animation-pro) - **34 stars** | `BSD-3-Clause`. Configure startup videos with playback controls, session triggers, clip libraries, overlay effects, and time-based selection.
   - Install: `dsh plugin --profile web add github:Yiheng-guo/dsh-boot-animation-pro`
 
+- [DSH Anthropic Fonts](https://github.com/Isilsolme/dsh-anthropic-fonts) - **33 stars** | `MIT`. Changes the DSH web interface and conversation fonts to Anthropic Sans and Anthropic Serif.
+  - Install: `dsh plugin --profile web add dsh-anthropic-fonts`
+
 - [DSH Skin Center](https://github.com/zhu1090093659/dsh-skins) - **33 stars** | `Apache-2.0`. Browses installed skins, previews appearance changes, and applies custom themes in the DSH web interface.
   - Install: `dsh plugin --profile web add @linxin666/dsh-client-ui-skin-center`
 
@@ -836,6 +938,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 
 - [DSH Piggy](https://github.com/CLICGGER-TYPES/dsh-piggy) - **31 stars** | `MIT`. Raise a virtual pig in the DSH interface with feeding, growth, jobs, travel, and optional game expansions.
   - Install: `dsh plugin --profile web add dsh-piggy@0.37.0`
+
+- [DeepSeek Harness Simplified Chinese](https://github.com/imlishiyuan/deepseek-harness-zh-cn) - **30 stars** | `Apache-2.0`. Sets Simplified Chinese as the default language for model reasoning and responses.
+  - Install: `dsh plugin --profile web add deepseek-harness-zh-cn`
 
 - [DSH Firefly Theme](https://github.com/Liu-ZA-81/dsh-theme-firefly) - **30 stars** | `MIT`. Apply a Firefly character wallpaper, green interface accents, and a launch animation to DSH.
   - Install: `dsh plugin --profile web add dsh-theme-firefly`
@@ -868,6 +973,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 
 - [Archify DSH](https://github.com/tt-a1i/archify) - **73.4k stars** | `MIT`. A DSH skill bundle for generating verifiable architecture, workflow, sequence, data-flow, and lifecycle diagrams.
   - Install: `dsh plugin --profile web add @tt-a1i/archify-dsh@0.1.0`
+
+- [Next AI Draw.io for DSH](https://github.com/DayuanJiang/next-ai-draw-io) - **37.1k stars** | `Apache-2.0`. Adds diagram tools and a live draw.io preview to the DeepSeek Harness sidebar.
+  - Install: `dsh plugin --profile web add @next-ai-drawio/dsh`
 
 - [DSH Web UI](https://github.com/zhu1090093659/dsh-web) - **8.1k stars** | `Apache-2.0`. A Web UI bundle with a task board, Git graph, remote access, live statistics, pets, skins, and image tools.
   - Install: `dsh plugin --profile web add @linxin666/dsh-web-all@latest`
@@ -923,6 +1031,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 - [DSH iOS](https://github.com/ZSeven-W/dsh-ios) - **308 stars** | `MIT`. An iOS companion bundle for DeepSeek Harness with native mobile controls and a Cordis client bridge.
   - Install: `dsh plugin --profile web add @zseven-w/dsh-ios@latest`
 
+- [DSH OneBot QQ](https://github.com/YUsaltyfish/dsh-onebot-qq) - **295 stars** | `MIT`. Connects DeepSeek Harness to QQ through a OneBot v11 bot with an extensible plugin system.
+  - Install: `dsh plugin --profile web add github:YUsaltyfish/dsh-onebot-qq`
+
 - [DSH Tianshu TUI](https://github.com/huiliyi37/dsh-tianshu-tui) - **284 stars** | `Apache-2.0`. A terminal interface that adds Tianshu workflows, evidence gates, TDD controls, and optional vision modules.
   - Install: `dsh plugin --profile tui add @huiliyi37/dsh-tianshu-tui`
 
@@ -934,6 +1045,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 
 - [DSH Uumit Remote](https://github.com/uumit-ai/dsh-uumit-remote) - **254 stars** | `MIT`. Connects DSH to the Uumit remote interface.
   - Install: `dsh plugin --profile web add @uumit-ai/dsh-uumit-remote@beta`
+
+- [DSH MCP Apps Host](https://github.com/oriliz/dsh-mcp-apps-host) - **214 stars** | `MIT`. Displays interactive interfaces from MCP Apps servers as sandboxed cards inside the DSH conversation.
+  - Install: `dsh plugin --profile web add github:oriliz/dsh-mcp-apps-host`
 
 - [DSH Damage Pulse](https://github.com/wssfk12138/dsh-damage-pulse) - **213 stars** | `MIT`. A DSH Web plugin that tracks token usage, account balance, session costs, and peak/off-peak pricing with a whale companion.
   - Install: `dsh plugin --profile web add github:wssfk12138/dsh-damage-pulse`
@@ -958,6 +1072,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 
 - [DSH OpenPencil](https://github.com/ZSeven-W/dsh-openpencil) - **180 stars** | `MIT`. An OpenPencil plugin that lets DSH agents preview, inspect, and edit real multi-frame design documents.
   - Install: `pnpm dlx --package=@deepseek-ai/dsh@0.1.0-rc.6 dsh plugin --profile web add @zseven-w/dsh-openpencil@latest`
+
+- [DSH Hongguo](https://github.com/frostming/dsh-hongguo) - **179 stars** | `MIT`. Adds an OpenHongguo short-drama player to the DSH sidebar.
+  - Install: `dsh plugin add github:frostming/dsh-hongguo`
 
 - [DSH Plugins Marketplace](https://github.com/bradeGithub/DSH-Plugins-Marketplace) - **169 stars** | `MIT`. A Web plugin market for discovering, installing, updating, and removing community DSH plugins from the settings interface.
   - Install: `dsh plugin --profile web install bradeGithub/DSH-Plugins-Marketplace`
@@ -1016,6 +1133,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 - [DSH Oil UI](https://github.com/oil-oil/dsh-oil-ui) - **100 stars** | `MIT`. Explore interface design directions, review previews, and refine HTML pages through a native DSH design workflow.
   - Install: `dsh plugin --profile web add github:oil-oil/dsh-oil-ui`
 
+- [DSH Think Game](https://github.com/NorthGateChat/dsh-think-game) - **100 stars** | `MIT`. Displays an inline mini-game arcade while DeepSeek Harness streams its reasoning.
+  - Install: `dsh plugin --profile desktop add github:NorthGateChat/dsh-think-game`
+
 - [DSH MarkText](https://github.com/Roland0511/dsh-marktext) - **98 stars** | `MIT`. Adds Markdown editing tools to the DSH interface.
   - Install: `dsh plugin --profile web add dsh-marktext`
 
@@ -1039,6 +1159,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 
 - [DSH Archive Manager](https://github.com/MichengAI/dsh-archive-manager) - **86 stars** | `Apache-2.0`. A DSH Web plugin for browsing, restoring, and managing archived sessions with sidebar controls.
   - Install: `dsh plugin --profile web add @michengai/dsh-archive-manager@latest --registry=https://registry.npmjs.org/`
+
+- [DSH Live Vibe Coding](https://github.com/Deiael/dsh-live-vibeCoding) - **86 stars** | `MIT`. Connects DeepSeek Harness to a Bilibili livestream with viewer messages, gift acknowledgments, and voice replies.
+  - Install: `dsh plugin --profile desktop add github:Deiael/dsh-live-vibeCoding`
 
 - [DSH Notification](https://github.com/omdsh-dev/dsh-notification) - **85 stars** | `MIT`. Browser desktop notifications for completed DSH turns with outcome toggles and keyword include or exclude rules.
   - Install: `dsh plugin --profile web add https://github.com/omdsh-dev/dsh-notification/archive/refs/tags/v0.1.2.tar.gz`
@@ -1091,6 +1214,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 - [Context Editor DSH](https://github.com/jermaine123123/agent-context-editor) - **63 stars** | `MIT`. Adds search, filtering, editing, hiding, restoring, and undo controls for plain-text DSH messages.
   - Install: `dsh plugin --profile <profile> add ./context-editor-deepseek-harness-0.3.0.tgz`
 
+- [DSHGo](https://github.com/xiazhi88/dshgo) - **63 stars** | `MIT`. Serves the DSH web interface on a local network with a layout for mobile browsers.
+  - Install: `dsh plugin --profile web add github:xiazhi88/dshgo`
+
 - [MultiVibe DSH Companion](https://github.com/thibautrey/multivibe) - **62 stars** | `Apache-2.0`. Connect DSH to a MultiVibe gateway and display available models and connection status in a sidebar panel.
   - Install: `dsh plugin add https://github.com/thibautrey/multivibe/releases/download/dsh-multivibe-v0.1.0/dsh-multivibe-0.1.0.tgz`
 
@@ -1127,8 +1253,20 @@ Each category below contains the actual plugin entries. Entries within a categor
 - [DSH Gov Portal](https://github.com/ExElectron/dsh-gov-portal) - **50 stars** | `MIT`. A DeepSeek Harness Web UI bundle that provides a government-style portal for sessions, models, permissions, and usage views.
   - Install: `dsh plugin --profile web add link:<absolute-path-to-dsh-gov-portal>`
 
+- [DSH Intelligent UI](https://github.com/dreamfarer-space/deepseek-harness-intelligent-ui) - **50 stars** | `MIT`. Renders interactive components and sandboxed streaming HTML widgets inside DSH conversations.
+  - Install: `dsh plugin --profile web add deepseek-harness-intelligent-ui`
+
+- [Rho for DSH](https://github.com/YuLab-SMU/Rho) - **50 stars** | `AGPL-3.0-only`. Connects DeepSeek Harness to an existing Rho project and its web interface.
+  - Install: `dsh plugin --profile web add dsh-rho`
+
+- [DSH CCGUI](https://github.com/zhukunpenglinyutong/dsh-ccgui) - **49 stars** | `MIT`. Runs external agent CLIs such as Claude Code, Codex, and Kimi from DeepSeek Harness.
+  - Install: `dsh plugin --profile web add dsh-ccgui@1.0.2`
+
 - [DSH Status Label](https://github.com/alingalingling/ui-status-label) - **49 stars** | `MIT`. Configurable running-turn status text for DSH Web, with a settings row and conversation-status provider.
   - Install: `dsh plugin --profile web add dsh-ui-status-label`
+
+- [DSH Gufa Code](https://github.com/liujiangnanchenjbguo/dsh-gufa-code) - **48 stars** | `MIT`. Adds a code editor, file tree, Git controls, and terminal beside the DSH conversation.
+  - Install: `dsh plugin add dsh-gufa-code`
 
 - [DSH Sticky Note](https://github.com/Meredith2328/dsh-sticky-note) - **48 stars** | `MIT`. A DSH Web sidebar note panel for saving ideas, reminders, and TODO items to the local archive.
   - Install: `dsh plugin --profile web add dsh-sticky-note`
@@ -1163,6 +1301,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 - [DSH Bottom Info Bar](https://github.com/songoao25/dsh-bottom-info-bar) - **39 stars** | `MIT`. A DeepSeek Harness information bar that shows the active provider and model, live balance, pricing status, and persisted session spending.
   - Install: `dsh plugin --profile web add dsh-bottom-info-bar`
 
+- [DSH Browser CDP](https://github.com/drscrewdriver/dsh-browser-cdp) - **39 stars** | `MIT`. Connects DeepSeek Harness to supported browsers and displays a live panel for viewing and controlling browser sessions.
+  - Install: `dsh plugin --profile web add github:drscrewdriver/dsh-browser-cdp`
+
 - [DSH Timeline](https://github.com/houyanchao/dsh-timeline) - **39 stars** | `GPL-3.0-or-later`. A DSH Web session timeline with navigation, bookmarks, exports, prompt storage, and quick notes.
   - Install: `dsh plugin --profile web add dsh-timeline`
 
@@ -1177,6 +1318,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 
 - [DSH BTW Side Questions](https://github.com/MichengAI/dsh-btw) - **37 stars** | `Apache-2.0`. Ask a separate read-only question about the current conversation context in an independent response bubble.
   - Install: `dsh plugin --profile web add @michengai/dsh-btw@1.0.8`
+
+- [DSH DeepSeek Chat](https://github.com/xingxingbk-git/dsh-deepseek-chat) - **37 stars** | `No standard license`. Adds a switch between chat and harness modes in DeepSeek Harness Desktop.
+  - Install: `dsh plugin --profile desktop add dsh-deepseek-chat@0.2.31`
 
 - [DSH in Hand](https://github.com/dingchenhui0618-arch/dsh-in-hand) - **37 stars** | `Apache-2.0`. Adds a mobile browser interface for conversations, delivered files, background tasks, and pending approvals.
   - Install: `dsh plugin --profile web add dsh-in-hand`
@@ -1210,6 +1354,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 
 - [DSH Share](https://github.com/hellodigua/dsh-share) - **34 stars** | `MIT`. A DSH plugin for sharing selected conversations and groups as images or Markdown.
   - Install: `dsh plugin --profile web add dsh-share`
+
+- [DSH VS Code Mode](https://github.com/Lenonss/DSH_VsCodeMode) - **34 stars** | `MIT`. Adds a Monaco editor with tabs, quick open, code snippets, and diff review to the DeepSeek Harness sidebar.
+  - Install: `dsh plugin --profile web add dsh-vscode-mode@0.30.0`
 
 - [DSH Workbench](https://github.com/loadingvx/deepseek-harness-workbench-plugin) - **34 stars** | `MIT`. A DeepSeek Harness Web workbench plugin with an editor, file and Git tools, session inspection, and workspace panels.
   - Install: `dsh plugin --profile web add dsh-workbench-plugin@0.1.32`
@@ -1262,6 +1409,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 - [DSH Chinese Pro](https://github.com/magian1127/deepseek-harness-zh_pro) - **30 stars** | `MIT`. Add interface styling, layout controls, and prompt injection to DeepSeek Harness.
   - Install: `dsh plugin --profile web add deepseek-harness-zh_pro`
 
+- [DSH DingTalk](https://github.com/DingTalk-Real-AI/dsh-dingtalk) - **30 stars** | `MIT`. Connects DeepSeek Harness to DingTalk.
+  - Install: `dsh plugin --profile web add @dingtalk-real-ai/dsh-dingtalk@latest`
+
 - [DSH Effort Slider](https://github.com/yuhub233/dsh-effort-slider) - **30 stars** | `MIT`. Adjust model reasoning effort through a visual slider with orchestration controls and subagent token-rate readouts.
   - Install: `dsh plugin add github:yuhub233/dsh-effort-slider`
 
@@ -1297,6 +1447,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 - [DSH Shared Image Generation](https://github.com/dataelement/dsh-desktop) - **14.7k stars** | `MIT`. Generate images through OpenAI or Seedream with shared conversation, presentation, and document assets in compatible DSH hosts.
   - Install: `npm pack ./packages/dsh-image-generation --pack-destination /absolute/output/directory && dsh plugin --profile web add /absolute/output/directory/dsh-image-generation-0.1.0.tgz`
 
+- [DSH ESP32 Agent](https://github.com/onehumanbeing/esp32-iphone-agent) - **5.1k stars** | `MIT`. Connects DeepSeek Harness to an ESP32 Agent board for viewing and controlling a connected iPhone.
+  - Install: `dsh plugin --profile web add dsh-esp32agent`
+
 - [Modlens](https://github.com/liustack/modlens) - **4.1k stars** | `MIT`. A vision plugin that returns structured OCR, layout, and semantic evidence to text-only DSH models.
   - Install: `dsh plugin --profile web add @liustack/modlens@3.16.6`
 
@@ -1327,6 +1480,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 - [DSH ImageGen](https://github.com/dickpy/dsh-imagegen) - **93 stars** | `Apache-2.0`. A DeepSeek Harness image workspace with provider settings, in-chat generation, editing, templates, and an asset gallery.
   - Install: `dsh plugin --profile web add @dickpy/dsh-imagegen`
 
+- [DSH Pose Studio](https://github.com/yang0/dsh-handraw-style) - **91 stars** | `No standard license`. Adds a pose and composition studio for preparing visual references in DeepSeek Harness.
+  - Install: `dsh plugin --profile web add "github:yang0/dsh-handraw-style"`
+
 - [DSH ComfyUI](https://github.com/fandc520/dsh-comfyui) - **89 stars** | `MIT`. A DSH plugin for driving ComfyUI to generate and process images and videos with workflow and asset panels.
   - Install: `dsh plugin --profile web add dsh-comfyui`
 
@@ -1338,6 +1494,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 
 - [DSH Video Storyboard](https://github.com/SAOS-3624/dsh-video-storyboard) - **60 stars** | `MIT`. Creates numbered video storyboard grids with timestamps, transcripts, and audio envelopes.
   - Install: `dsh plugin --profile web add dsh-video-storyboard`
+
+- [DSH Watch Together](https://github.com/SAOS-3624/dsh-watch-together) - **50 stars** | `Apache-2.0`. Shares video storyboards, subtitles, and room audio with a DSH conversation during playback.
+  - Install: `dsh plugin --profile web add dsh-watch-together`
 
 - [DSH Design QA](https://github.com/sunxin-ai/dsh-design-qa) - **44 stars** | `MIT`. A DeepSeek Harness plugin for on-demand image inspection, design-fidelity checks, and a reproducible visual defect benchmark.
   - Install: `dsh plugin --profile web add dsh-design-qa`
@@ -1374,11 +1533,20 @@ Each category below contains the actual plugin entries. Entries within a categor
 - [Reactive Resume DSH Plugin](https://github.com/reactive-resume/reactive-resume) - **43.5k stars** | `MIT`. A DeepSeek Harness bundle that connects Reactive Resume to a session for reading, creating, and editing resumes and job applications.
   - Install: `dsh plugin --profile web add dsh-plugin-reactive-resume`
 
+- [Huashu Nuwa](https://github.com/alchaincyf/nuwa-skill) - **38.6k stars** | `MIT`. Registers a research skill that packages a person's documented methods and decision patterns as reusable agent instructions.
+  - Install: `dsh plugin --profile web add github:alchaincyf/nuwa-skill`
+
 - [Reasonix DSH Subagent](https://github.com/esengine/DeepSeek-Reasonix) - **35.9k stars** | `MIT`. Connect an installed Reasonix agent to DSH 0.2.1-rc.2 through the native ACP subagent provider.
   - Install: `reasonix setup && dsh plugin --profile web add "github:esengine/DeepSeek-Reasonix#path:/integrations/dsh-plugin"`
 
+- [Huashu Design](https://github.com/alchaincyf/huashu-design) - **29.8k stars** | `MIT`. Registers a design skill for creating HTML prototypes, slide decks, animations, and visualizations with PDF and editable PowerPoint export.
+  - Install: `dsh plugin --profile desktop add github:alchaincyf/huashu-design`
+
 - [Planning with Files DSH](https://github.com/OthmanAdi/planning-with-files) - **27.3k stars** | `MIT`. Maintain file-based task plans with per-turn reminders, compaction recovery, and completion checks.
   - Install: `cd .dsh/packages/dsh-planning-with-files && npm install --ignore-scripts && npm run build && dsh plugin --profile web add .`
+
+- [Plannotator for DSH](https://github.com/backnotprop/plannotator) - **13.5k stars** | `MIT OR Apache-2.0`. Opens a visual review interface for DeepSeek Harness plans with inline annotations and review commands.
+  - Install: `dsh plugin --profile desktop add @plannotator/dsh`
 
 - [Ouroboros](https://github.com/Q00/ouroboros) - **6.1k stars** | `MIT`. A DeepSeek Harness bundle that exposes the Ouroboros spec-first development workflow as native tools and chat commands.
   - Install: `dsh plugin --profile web add "github:Q00/ouroboros#main&path:integrations/dsh-plugin"`
@@ -1398,6 +1566,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 - [DS Bot Team](https://github.com/Fei2411/DS-Bot) - **3.8k stars** | `Apache-2.0`. Run persistent DSH bots with individual contexts, bot-to-bot messages, group chats, and shared task coordination.
   - Install: `dsh plugin --profile web add ds-bot@0.2.2`
 
+- [LoopForge for DSH](https://github.com/Tencent/LoopForge) - **3.8k stars** | `MIT`. Runs LoopForge Local development workflows in DSH with phase tracking, status commands, and human approval gates.
+  - Install: `loopforge skills install dsh && dsh plugin --profile web add -w /path/to/LoopForge/local/dsh-plugin`
+
 - [Treg DSH](https://github.com/superdesigndev/treg) - **3.7k stars** | `Apache-2.0 + additional terms`. A DSH bundle that exposes the Treg tool registry as an optional MCP connector and packaged Skill.
   - Install: `dsh plugin --profile web add github:superdesigndev/treg`
 
@@ -1412,6 +1583,12 @@ Each category below contains the actual plugin entries. Entries within a categor
 
 - [DSH Agent Teams](https://github.com/NanmiCoder/dsh-agent-teams) - **1.8k stars** | `MIT`. A team orchestration plugin that adds tools for creating agent groups, assigning work, and tracking shared state.
   - Install: `dsh plugin --profile web add @nanmicoder/dsh-agent-teams`
+
+- [Brooks Lint](https://github.com/hyhmrright/brooks-lint) - **1.6k stars** | `MIT`. Registers six engineering review skills for code quality, architecture, and maintenance in DeepSeek Harness.
+  - Install: `dsh plugin --profile web add brooks-lint`
+
+- [DSH Media Desk](https://github.com/woniuniuniu/dsh-media-desk) - **1.5k stars** | `MIT`. Creates video scripts, titles, cover images, and storyboard frames from project notes in DSH Desktop.
+  - Install: `dsh plugin --profile desktop add dsh-media-desk`
 
 - [DSH IM](https://github.com/xmanrui/dsh-im) - **1.5k stars** | `MIT`. A single DSH settings plugin for connecting Feishu, WeChat, DingTalk, WeCom, QQ, Slack, Telegram, Discord, and WhatsApp bots.
   - Install: `dsh plugin --profile web add @xmanrui/dsh-im`
@@ -1449,6 +1626,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 - [StudyMate DSH](https://github.com/Miaotofu01/Study-Mate) - **916 stars** | `MIT`. Add learning and question-answering presets, study materials, and progress tracking for math and computer science.
   - Install: `dsh plugin --profile web add @yunmiao/studymate@2.0.1`
 
+- [AGY Staff](https://github.com/keli-wen/agy-staff) - **893 stars** | `MIT`. Delegates tasks from DeepSeek Harness to Gemini through the Google Antigravity CLI.
+  - Install: `dsh plugin --profile desktop add github:keli-wen/agy-staff`
+
 - [OpenWrite DSH](https://github.com/LiPu-jpg/Openwrite) - **763 stars** | `Apache-2.0`. An interactive DeepSeek Harness writing suite for planning, drafting, and revising long-form fiction in a Web profile.
   - Install: `dsh plugin --profile web add -w dsh-openwrite@latest`
 
@@ -1463,6 +1643,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 
 - [Superdesign DSH](https://github.com/superdesigndev/superdesign-skill) - **610 stars** | `MIT`. A DeepSeek Harness bundle that brings Superdesign's code-aware interface design workflow into an agent session.
   - Install: `dsh plugin --profile <name> add github:superdesigndev/superdesign-skill`
+
+- [DSH Game Studio](https://github.com/ZSeven-W/dsh-game-studio) - **585 stars** | `MIT`. Builds small 2D and 3D games, runs browser playtests, and exports projects for WeChat Mini Games or GitHub Pages.
+  - Install: `dsh plugin --profile web add @zseven-w/dsh-game-studio@latest`
 
 - [ModSearch](https://github.com/liustack/modsearch) - **565 stars** | `MIT`. A DSH web-search plugin that adds search, X search, and focused page reading through the ModSearch engine chain.
   - Install: `npx -y @deepseek-ai/dsh plugin --profile web add @liustack/modsearch@latest`
@@ -1481,6 +1664,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 
 - [DSH Workflow Lite](https://github.com/Minglink/dsh-jailbreak-workflow) - **483 stars** | `MIT`. Defines agent workflows as JSON graphs with prompts and optional run state.
   - Install: `dsh plugin --profile web add @xiaoso/dsh-workflow-lite`
+
+- [Huashu Excel](https://github.com/alchaincyf/huashu-excel) - **473 stars** | `MIT`. Registers a spreadsheet skill for working with Excel files through DeepSeek Harness.
+  - Install: `dsh plugin --profile desktop add github:alchaincyf/huashu-excel`
 
 - [DSH Hub Agent Tools](https://github.com/pax-beehive/dsh-hub-cli) - **458 stars** | `MIT`. A DeepSeek Harness bundle that gives agents tools for inspecting, planning, applying, and rolling back reproducible plugin and profile installations.
   - Install: `dsh plugin --profile web add @dsh-plugin-hub/dsh-plugin`
@@ -1503,6 +1689,12 @@ Each category below contains the actual plugin entries. Entries within a categor
 - [DSH Plugin Subscriptions](https://github.com/V1ki/dsh-plugin-subscriptions) - **399 stars** | `MIT`. An OAuth-based provider plugin that connects ChatGPT, Claude, and Grok subscriptions to DSH without separate API keys.
   - Install: `dsh plugin --profile web add dsh-plugin-subscriptions`
 
+- [DSH Craft Anything](https://github.com/Fanqi89/dsh-craft-anything) - **365 stars** | `MIT`. Connects the local Craft Anything CLI to DSH through MCP and adds controls for managing its commands and status.
+  - Install: `dsh plugin --profile desktop add github:Fanqi89/dsh-craft-anything#v0.1.1`
+
+- [OmAgents for DSH](https://github.com/omagents/omagents) - **360 stars** | `MIT`. Connects the OmAgents coordination runtime to a DeepSeek Harness profile.
+  - Install: `dsh plugin --profile web add @omagents/omagents-dsh`
+
 - [Harmony Next DSH](https://github.com/linhay/harmony-next.skills) - **355 stars** | `MIT`. A DSH plugin that provides HarmonyOS NEXT development skills and offline reference materials.
   - Install: `dsh plugin --profile demo add github:linhay/harmony-next.skills`
 
@@ -1514,6 +1706,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 
 - [DSH Taskboard](https://github.com/shengsheng90/DSH-taskboard) - **330 stars** | `Apache-2.0`. A DeepSeek Harness taskboard bundle for organizing tasks and monitoring workflow progress.
   - Install: `dsh plugin --profile web add -w /absolute/path/to/shengsheng-dsh-taskboard-<version>.tgz`
+
+- [BloomTutor for DSH](https://github.com/Li-Evan/BloomTutor) - **319 stars** | `MIT`. Registers BloomTutor teaching skills for guided lessons and practice in DeepSeek Harness.
+  - Install: `dsh plugin --profile web add bloomtutor-dsh`
 
 - [DSH Agent Team GUI](https://github.com/toolclub/dsh-agent-team-gui) - **281 stars** | `MIT`. Persistent multi-model teams for DSH with durable orchestration, DAG workflows, run history, and provider-reported usage.
   - Install: `dsh plugin --profile web add -w github:toolclub/dsh-agent-team-gui#v0.5.0`
@@ -1581,6 +1776,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 - [Lowtide DSH](https://github.com/KelaoHu/dsh-lowtide) - **170 stars** | `MIT`. A DeepSeek Harness plugin that schedules model work around configured prices and availability with semi-automatic or full-automatic runs.
   - Install: `dsh plugin --profile web add https://github.com/KelaoHu/dsh-lowtide/releases/latest/download/dsh-lowtide.tgz`
 
+- [EasySlides for DSH](https://github.com/Rimagination/easyslides) - **169 stars** | `MIT`. Creates editable academic presentations and extracts reusable templates from PowerPoint files.
+  - Install: `dsh plugin --profile desktop add easyslides`
+
 - [DSH Usage Stats](https://github.com/Ychris12138/dsh-usage-stats) - **168 stars** | `MIT`. A DSH Web dashboard for token usage, provider balances, subscription quotas, and historical activity.
   - Install: `dsh plugin --profile web add github:Ychris12138/dsh-usage-stats`
 
@@ -1622,6 +1820,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 
 - [DSH Workflow](https://github.com/omdsh-dev/dsh_workflow) - **131 stars** | `MIT`. A reusable DSH workflow layer for multi-agent runs with saved plans, approvals, background jobs, and resumable execution.
   - Install: `dsh plugin --profile web add github:dsh-external/dsh_workflow#main`
+
+- [DSH Super Kanban](https://github.com/topmindspace/dsh-super-kanban) - **127 stars** | `MIT`. Turns DSH sessions into board tasks for tracking progress and reviewing deliverables.
+  - Install: `dsh plugin --profile desktop add dsh-super-kanban@0.10.5`
 
 - [Consensus Pipeline DSH](https://github.com/fangqian616/consensus-pipeline) - **125 stars** | `MIT`. A DeepSeek Harness plugin for multi-agent research pipelines with department debates, progress updates, and report previews.
   - Install: `npx -p @deepseek-ai/dsh dsh plugin --profile web add file:./consensus-pipeline/dsh-plugin`
@@ -1665,8 +1866,14 @@ Each category below contains the actual plugin entries. Entries within a categor
 - [SBTD DSH](https://github.com/KunoLu/sbtd-plugins) - **108 stars** | `Apache-2.0`. Run planning and development workflows through the SBTD DeepSeek Harness bundle.
   - Install: `dsh plugin --profile web add @kunolu/dsh-sbtd@next`
 
+- [DSH to Figma](https://github.com/Duoasa/DSH-to-Figma) - **107 stars** | `MIT`. Connects DeepSeek Harness to Figma for canvas editing, design context, assets, and screenshots.
+  - Install: `dsh plugin --profile web add dsh-to-figma@latest`
+
 - [DSH Auth In One](https://github.com/Stormycry-cryp/dsh-AuthInOne) - **104 stars** | `MIT`. A DeepSeek Harness authentication bundle that manages common sign-in and profile setup flows.
   - Install: `dsh plugin --profile web add github:Stormycry-cryp/dsh-AuthInOne#v0.2.0-alpha.4`
+
+- [DSH Session Messaging](https://github.com/tonyzdev/dsh-session-messaging) - **103 stars** | `MIT`. Lets top-level DSH sessions discover, message, and start other sessions.
+  - Install: `dsh plugin --profile web add github:tonyzdev/dsh-session-messaging`
 
 - [DSH Codex Subscription](https://github.com/WSL043/dsh-codex-subscription) - **102 stars** | `MIT`. A DSH bundle for connecting ChatGPT and Codex subscriptions with OAuth, model access, usage, search, and image tools.
   - Install: `dsh plugin --profile web add dsh-codex-subscription`
@@ -1737,6 +1944,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 - [DeepSeek Flow](https://github.com/kanghelyu/dsh-deepseek-flow) - **74 stars** | `MIT`. A Markdown-first workflow editor for DSH with a synchronized canvas, Boolean gates, reviewable changes, and AI-assisted workflow maintenance.
   - Install: `dsh plugin --profile web add "github:kanghelyu/dsh-deepseek-flow#main"`
 
+- [DSH Quant](https://github.com/pengpengyi92/dsh-quant) - **73 stars** | `MIT`. Adds quantitative research tools for market data, modeling, risk analysis, and execution workflows.
+  - Install: `dsh plugin --profile web add dsh-quant@0.92.0`
+
 - [DSH Agency Agents](https://github.com/MichengAI/dsh-agency-agents) - **72 stars** | `Apache-2.0`. A DeepSeek Harness bundle with 271 summonable specialist agents for research, engineering, writing, and other tasks.
   - Install: `dsh plugin --profile web add @michengai/dsh-agency-agents@latest --registry=https://registry.npmjs.org/`
 
@@ -1778,6 +1988,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 
 - [DSH Flash Presets](https://github.com/LarryE135/dsh-flash-presets) - **64 stars** | `MIT`. Add Flash-oriented agent presets for DSH 0.2.1 with configured planning, compaction, and delegation policies.
   - Install: `dsh plugin --profile web add dsh-flash-presets@0.2.4`
+
+- [DSH Super Code](https://github.com/ArtlexYoung/dsh-super-code) - **64 stars** | `Apache-2.0`. Adds task-focused coding presets, specialist teams, and persistent task memory to DeepSeek Harness.
+  - Install: `dsh plugin --profile web add dsh-super-code`
 
 - [DSH Passwords](https://github.com/slywalker2006/dsh-passwords) - **63 stars** | `GPL-3.0-only`. A DeepSeek Harness gateway plugin for login protection, per-user permissions and quotas, rate limits, audit logs, and automatic HTTPS.
   - Install: `curl -fsSL https://raw.githubusercontent.com/slywalker2006/dsh-passwords/main/install.sh | bash`
@@ -1842,6 +2055,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 - [DSH Nested Followups](https://github.com/sluminositys/dsh-nested-followups) - **49 stars** | `MIT`. A DSH Web plugin for creating isolated follow-up branches from any answer and continuing them at arbitrary depth.
   - Install: `dsh plugin --profile web add dsh-nested-followups`
 
+- [DSH Session Superagent](https://github.com/MYCF711/dsh-session-superagent) - **49 stars** | `MIT`. Watches a GitHub repository and resumes a DeepSeek Harness session when work needs attention.
+  - Install: `dsh plugin --profile desktop add dsh-session-superagent`
+
 - [DSH AGY](https://github.com/chaos-03x/dsh-agy) - **48 stars** | `MIT`. A DeepSeek Harness provider plugin for Google Antigravity OAuth login, model access, and multi-account rotation.
   - Install: `dsh plugin --profile web add dsh-agy`
 
@@ -1850,6 +2066,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 
 - [IoT Thinking Compression](https://github.com/Roninton/IoT-items-of-thoughts) - **48 stars** | `MIT`. Compress completed model reasoning blocks into labeled thought nodes through the DSH streaming pipeline.
   - Install: `dsh plugin --profile web add /absolute/path/to/IoT-items-of-thoughts/dsh-plugin-iot-thinking`
+
+- [DSH Any Audio](https://github.com/cloudoyx/any-audio) - **46 stars** | `MIT`. Composes, narrates, and mixes audio tracks on a timeline inside DeepSeek Harness.
+  - Install: `dsh plugin --profile desktop add dsh-any-audio`
 
 - [DSH Douyin Agent](https://github.com/LockyBee/dsh-douyin-agent) - **46 stars** | `MIT`. Adds a Douyin viewing assistant with interest memory, settings, and viewing reports.
   - Install: `dsh plugin --profile web add dsh-douyin-browser-local@1.4.6`
@@ -1862,6 +2081,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 
 - [DSH Doublecheck](https://github.com/PerryLink/dsh-doublecheck) - **44 stars** | `Apache-2.0`. A DeepSeek Harness bundle that adds requirement review, test-evidence gates, adversarial delivery review, and durable handoff reports.
   - Install: `dsh plugin --profile web add dsh-doublecheck`
+
+- [DSH Qwen Paint](https://github.com/yanfei0725/dsh-qwen-paint) - **44 stars** | `BUSL-1.1`. Connects DSH to local ComfyUI workflows for images, video, speech synthesis, and presentation assets.
+  - Install: `dsh plugin add dsh-qwen-paint`
 
 - [DSH Writing Guard](https://github.com/xmutfyh/dsh-plugin-writing-guard) - **43 stars** | `MIT`. A DeepSeek Harness plugin for scientific writing checks, journal-fit guidance, and deterministic DOCX integrity validation.
   - Install: `dsh plugin add dsh-plugin-writing-guard`
@@ -1886,6 +2108,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 
 - [DSH Plugin Guide](https://github.com/PerryLink/dsh-plugin-guide) - **41 stars** | `Apache-2.0`. A DSH bundle with plugin-development documentation, a scaffolder, a static checker, and a pack verifier.
   - Install: `dsh plugin --profile web add dsh-plugin-guide`
+
+- [DSH PPT](https://github.com/STARDUSTLC666/dsh-ppt) - **41 stars** | `MIT`. Creates and edits presentations with export to offline HTML, editable PowerPoint, and project bundles.
+  - Install: `dsh plugin --profile desktop add dsh-ppt`
 
 - [DSH PUA Task Controls](https://github.com/MichengAI/dsh-pua) - **41 stars** | `Apache-2.0`. Configure task persistence, personas, acceptance loops, and live task status cards in DSH.
   - Install: `dsh plugin --profile web add @michengai/dsh-pua@1.0.3`
@@ -1940,6 +2165,12 @@ Each category below contains the actual plugin entries. Entries within a categor
 
 - [DSH Trading](https://github.com/maddogfinance/dsh-trading) - **37 stars** | `MIT`. A DeepSeek Harness trading bundle with market data, analysis tools, risk guards, verdicts, and Web chart support.
   - Install: `export DSH_HOME=~/.dsh-trading && dsh plugin --profile trading add @dsh-trading/bundle`
+
+- [DSH ComfyUI Workbench](https://github.com/YuChenLiao/dsh-comfyui-workbench) - **36 stars** | `MIT`. Runs ComfyUI workflows from DSH and organizes generated images and other outputs in a searchable asset library.
+  - Install: `dsh plugin --profile desktop add github:YuChenLiao/dsh-comfyui-workbench`
+
+- [DSH HyperFrames](https://github.com/STARDUSTLC666/dsh-hyperframes) - **36 stars** | `MIT`. Creates HTML-based videos with templates, browser previews, and local MP4 export in DeepSeek Harness.
+  - Install: `dsh plugin --profile desktop add dsh-hyperframes`
 
 - [DSH Pentester](https://github.com/fb0sh/dsh-pentester) - **36 stars** | `MIT`. Run a PTES-based penetration testing workflow through a root orchestrator and specialist presets.
   - Install: `dsh plugin --profile web add dsh-pentester@latest`
@@ -1998,11 +2229,29 @@ Each category below contains the actual plugin entries. Entries within a categor
 - [DSH Save Money](https://github.com/zhu168/dsh-save-money) - **34 stars** | `MIT`. A DeepSeek Harness bundle for tracking model usage and helping reduce unnecessary token spending.
   - Install: `npx @deepseek-ai/dsh plugin --profile web add dsh-save-money`
 
+- [DSH Team Control](https://github.com/hunmer/dsh-team-control) - **34 stars** | `MIT`. Manages DSH subagent teams and tasks through a local service with per-member permissions.
+  - Install: `dsh plugin --profile web add dsh-team-control`
+
 - [DSH Tool Management](https://github.com/ouli-1242/dsh-plugin-tool-management) - **34 stars** | `MIT`. Manages MCP servers, skills, memory, subagents, prompts, and archived sessions from one settings panel.
   - Install: `dsh plugin --profile web add dsh-plugin-tool-management`
 
+- [DSH UI UX Pro Max](https://github.com/ChenYiming-aaa/dsh-ui-ux-pro-max) - **34 stars** | `MIT`. Adds offline tools for design recommendations, interface reviews, and searches across UI patterns and guidelines.
+  - Install: `dsh plugin --profile desktop add dsh-ui-ux-pro-max@1.4.1`
+
 - [DSH Web Tools](https://github.com/A3Boy/dsh-web-tools) - **34 stars** | `MIT`. Search the web through multiple providers and fetch pages with configurable fallbacks.
   - Install: `dsh plugin --profile web add github:A3Boy/dsh-web-tools`
+
+- [DSH AI Team](https://github.com/suifei/dsh-ai-team) - **33 stars** | `MIT`. Coordinates concurrent projects with task owners, discussion threads, an inbox, and an append-only team ledger.
+  - Install: `dsh plugin --profile ai-team add @suifei/dsh-ai-team`
+
+- [DSH Embedded Workbench](https://github.com/AmethystLuna/embedded-workbench) - **33 stars** | `MIT`. Adds firmware planning and verification rules for embedded C and C++ projects in DSH.
+  - Install: `dsh plugin --profile web add dsh-embedded-workbench`
+
+- [DSH Harness One](https://github.com/chumingjun/dsh-harness-one) - **33 stars** | `MIT`. Runs visual agent workflows with dependency graphs, execution monitoring, recovery, and Feishu integration.
+  - Install: `dsh plugin --profile web add dsh-harness-one`
+
+- [DSH Heartbeat](https://github.com/Kanadego/dsh-heartbeat) - **33 stars** | `MIT`. Schedules agent reflection and controls when a DeepSeek Harness session sends proactive messages.
+  - Install: `dsh plugin --profile web add @kanadego/dsh-heartbeat`
 
 - [DSH Qoder Connector](https://github.com/dingminhua/dsh-connect-qoder) - **33 stars** | `MIT`. Connects Qoder accounts to DSH with account pooling, failover, and a credits overview.
   - Install: `dsh plugin --profile web add @dmh2002/dsh-connect-qoder`
@@ -2033,6 +2282,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 
 - [DSH Godot Skill](https://github.com/akira399/dsh-godot-skill) - **32 stars** | `MIT`. Register a Godot 4 development skill for game scripting, graphics, physics, and export tasks.
   - Install: `dsh plugin --profile web add github:akira399/dsh-godot-skill`
+
+- [DSH Novel Writer (siweina)](https://github.com/siweina/dsh-novel-writer) - **32 stars** | `MIT`. Adds tools for chapter planning, drafting, continuity checks, and manuscript analysis.
+  - Install: `dsh plugin add dsh-novel-writer`
 
 - [DSH AgentRouter Provider](https://github.com/aqiu817/dsh-llm-agentrouter) - **31 stars** | `MIT`. Connect AgentRouter models to DSH with endpoint switching and request compatibility settings.
   - Install: `dsh plugin --profile web add dsh-llm-agentrouter@2.5.0`
@@ -2111,6 +2363,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 
 - [DSH Whale Report](https://github.com/SenmuuuuW/dsh-whale-report) - **30 stars** | `MIT`. A DSH reporting plugin that generates daily, weekly, monthly, yearly, or custom-range reports from session event logs.
   - Install: `dsh plugin --profile web add github:SenmuuuuW/dsh-whale-report`
+
+- [Matt Pocock Skills for DSH](https://github.com/gongyijie85/mattpocock-skills-dsh) - **30 stars** | `MIT`. Registers adapted Matt Pocock skills for clarifying requirements and writing agent-facing project instructions.
+  - Install: `dsh plugin --profile web add github:gongyijie85/mattpocock-skills-dsh`
 
 - [Novel Writer DSH](https://github.com/sailoumili/novel-writer) - **30 stars** | `MIT`. Install a novel-writing agent preset with a conductor and specialist subagents.
   - Install: `dsh plugin --profile web add novel-writer`
