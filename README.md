@@ -1491,7 +1491,7 @@ Each category below contains the actual plugin entries. Entries within a categor
 - [AnySearch DSH](https://github.com/anysearch-team/anysearch-dsh) - **432 stars** | `MIT`. Web search for DSH with source discovery, vertical search, bounded batch queries, and cleaned page content.
   - Install: `npx -y @deepseek-ai/dsh plugin --profile web add @anysearch/anysearch-dsh`
 
-- [AgentCompare](https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare) - **426 stars** | `MIT`. AgentCompare compares 2–4 answers, files or live pages in the DSH Desktop/Web main conversation, with Chinese/English UI, shared conversation context, blind or open picks and reviewed adoption.
+- [AgentCompare](https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare) - **458 stars** | `MIT`. AgentCompare compares 2–4 answers, files or live pages in the DSH Desktop/Web main conversation, with Chinese/English UI, shared conversation context, blind or open picks and reviewed adoption. · [3.3.0 screenshots and demo](https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare/blob/v3.3.0/docs/storefront-gallery.md)
   - Install: `dsh plugin --profile web add dsh-agent-compare@3.1.1`
 
 - [Oh Story DSH](https://github.com/zenstory-ai/oh-story-dsh) - **421 stars** | `MIT`. A DSH plugin for fiction and short-drama production with writing skills, specialist roles, workspace routing, and previews.
