@@ -1758,6 +1758,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 - [AnySearch DSH](https://github.com/anysearch-team/anysearch-dsh) - **432 stars** | `MIT`. Web search for DSH with source discovery, vertical search, bounded batch queries, and cleaned page content.
   - Install: `npx -y @deepseek-ai/dsh plugin --profile web add @anysearch/anysearch-dsh`
 
+- [AgentCompare](https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare) - **500 stars** | `MIT`. AgentCompare compares 2–4 answers, files or live pages in the DSH Desktop/Web main conversation, with Chinese/English UI, shared conversation context, blind or open picks and reviewed adoption. · [Screenshots and demo](https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare/blob/main/docs/storefront-gallery.md)
+  - Install: `dsh plugin --profile web add dsh-agent-compare@3.1.1`
+
 - [Oh Story DSH](https://github.com/zenstory-ai/oh-story-dsh) - **421 stars** | `MIT`. A DSH plugin for fiction and short-drama production with writing skills, specialist roles, workspace routing, and previews.
   - Install: `dsh plugin --profile web add @oh-story/dsh@0.1.4`
 
@@ -2096,9 +2099,6 @@ Each category below contains the actual plugin entries. Entries within a categor
 
 - [OpenBiliClaw](https://github.com/whiteguo233/dsh-openbiliclaw) - **59 stars** | `BSD-3-Clause`. A DeepSeek Harness bundle for OpenBiliClaw workflows and related content tools.
   - Install: `dsh plugin --profile web add @openbiliclaw/dsh-plugin`
-
-- [DSH Agent Compare](https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare) - **57 stars** | `MIT`. Compares two implementations of a task with live previews, shared checks, and review controls.
-  - Install: `dsh plugin --profile web add dsh-agent-compare@1.0.0`
 
 - [DSH All-in-One Suite](https://github.com/whyihaveyou/dsh-suite) - **57 stars** | `MIT`. An all-in-one DSH plugin suite bundling a store, notifications, session export, team board, presets, and themes.
   - Install: `dsh plugin --profile web add @dsh-suite/all`
