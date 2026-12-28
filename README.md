@@ -796,6 +796,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 - [DSH Cobot](https://github.com/PersistentJZH/dsh-cobot) - **94 stars** | `MIT`. Remembers tasks across workspaces and follows up on unfinished work.
   - Install: `dsh plugin --profile desktop add dsh-cobot`
 
+- [QuoteMem](https://github.com/QuoteMem/QuoteMem) - **88 stars** | `MIT`. Stores memories across DeepSeek Harness sessions on your computer with their original quotes and earlier versions.
+  - Install: `dsh plugin --profile quotemem add quotemem`
+
 - [Code2KB for DSH](https://github.com/Ethereal-Space-one/code2kb-agent-toolkit) - **85 stars** | `Apache-2.0`. Builds searchable knowledge bases from evidence tied to specific source code revisions.
   - Install: `dsh plugin --profile desktop add code2kb-dsh`
 
