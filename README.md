@@ -2013,6 +2013,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 - [DSH Game Studio](https://github.com/ZSeven-W/dsh-game-studio) - **585 stars** | `MIT`. Builds small 2D and 3D games, runs browser playtests, and exports projects for WeChat Mini Games or GitHub Pages.
   - Install: `dsh plugin --profile web add @zseven-w/dsh-game-studio@latest`
 
+- [AgentCompare](https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare) - **580 stars** | `MIT`. Compare two to six answers, files, or live pages in a DSH Desktop or Web chat and review changes before applying them.
+  - Install: `dsh plugin --profile web add dsh-agent-compare`
+
 - [ModSearch](https://github.com/liustack/modsearch) - **565 stars** | `MIT`. A DSH web-search plugin that adds search, X search, and focused page reading through the ModSearch engine chain.
   - Install: `npx -y @deepseek-ai/dsh plugin --profile web add @liustack/modsearch@latest`
 
@@ -2456,9 +2459,6 @@ Each category below contains the actual plugin entries. Entries within a categor
 
 - [DSH Locus Bridge](https://github.com/Kide-Lee/dsh-locus-bridge) - **58 stars** | `GPL-3.0-or-later`. Connects DSH tools to the Locus plugin inside a running Unity project.
   - Install: `dsh plugin --profile <profile> add github:Kide-Lee/dsh-locus-bridge`
-
-- [DSH Agent Compare](https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare) - **57 stars** | `MIT`. Compares two implementations of a task with live previews, shared checks, and review controls.
-  - Install: `dsh plugin --profile web add dsh-agent-compare@1.0.0`
 
 - [DSH All-in-One Suite](https://github.com/whyihaveyou/dsh-suite) - **57 stars** | `MIT`. An all-in-one DSH plugin suite bundling a store, notifications, session export, team board, presets, and themes.
   - Install: `dsh plugin --profile web add @dsh-suite/all`
