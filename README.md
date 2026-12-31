@@ -1448,6 +1448,9 @@ Each category below contains the actual plugin entries. Entries within a categor
 - [RDSH Agent UI Bundle](https://github.com/jimoto-no-llm/rustdsh) - **83 stars** | `MIT`. Render charts, tables, choices, diffs, and test results inside DSH conversations and return selections to the same session.
   - Install: `dsh plugin --profile web add /absolute/path/to/rustdsh/plugins/rdsh-agent-ui`
 
+- [DSH Explore](https://github.com/beacon-ai-labs/dsh-explore) - **80 stars** | `DSH Explore Plugin License`. Adds a sidebar for finding and trying interactive AI projects in DSH Web.
+  - Install: `dsh plugin --profile web add -w @beacon-ai-labs/dsh-explore@0.6.22 --save-exact`
+
 - [ZAT DSH Engine](https://github.com/mishibeikejie/zat-dsh-engine) - **79 stars** | `MIT`. A Web UI marketplace for searching, installing, updating, and rolling back community DSH plugins.
   - Install: `dsh plugin --profile web add github:mishibeikejie/zat-dsh-engine`
 
@@ -1480,9 +1483,6 @@ Each category below contains the actual plugin entries. Entries within a categor
 
 - [DSH Session Manager](https://github.com/dream12347/dsh-session-manager) - **68 stars** | `MIT`. A DSH Web session manager for archived sessions, trash recovery, activity statistics, forking, workspace grouping, and context settings.
   - Install: `dsh plugin --profile web add github:dream12347/dsh-session-manager#v0.2.2`
-
-- [DSH Explore](https://github.com/beacon-ai-labs/dsh-explore) - **67 stars** | `DSH Explore Plugin License`. Adds a gallery for browsing, previewing, and remixing interactive AI projects.
-  - Install: `dsh plugin --profile web add -w @beacon-ai-labs/dsh-explore@0.6.15 --save-exact`
 
 - [DSH Auto Collapse](https://github.com/a179-sanae/dsh-auto-collapse) - **64 stars** | `MIT`. A DSH Web client plugin that folds tool cards and reasoning blocks into compact summaries.
   - Install: `dsh plugin --profile web add dsh-auto-collapse`
